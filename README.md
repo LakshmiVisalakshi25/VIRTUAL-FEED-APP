@@ -114,7 +114,7 @@ virtual-feed-app
 ### 1. Clone the repository
 
 ```
-git clone <repository-url>
+git clone https://github.com/LakshmiVisalakshi25/VIRTUAL-FEED-APP
 cd virtual-feed-app
 ```
 
