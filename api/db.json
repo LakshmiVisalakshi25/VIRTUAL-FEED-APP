@@ -1,0 +1,49 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "caption": "Beautiful view!",
+      "likes": 10,
+      "isLiked": false
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "caption": "Morning vibes",
+      "likes": 6,
+      "isLiked": false
+    },
+    {
+      "id": "3",
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "caption": "Nature is amazing",
+      "likes": 8,
+      "isLiked": false
+    },
+    {
+      "id": "4",
+      "userId": 2,
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "caption": "Weekend trip",
+      "likes": 4,
+      "isLiked": false
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "lakshmi",
+      "avatarUrl": "https://i.pravatar.cc/150?u=1"
+    },
+    {                                                                            
+      "id": "2",
+      "username": "student",
+      "avatarUrl": "https://i.pravatar.cc/150?u=2"
+    }
+  ],
+  "comments": []
+}
